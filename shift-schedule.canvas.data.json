@@ -1,0 +1,136 @@
+{
+  "dailyK": "12",
+  "minPt": "19",
+  "maxPt": "25",
+  "targetDays": "16",
+  "workers": [
+    {
+      "id": "w1",
+      "name": "A",
+      "points": 2,
+      "offDaysInput": "7, 14"
+    },
+    {
+      "id": "w2",
+      "name": "B",
+      "points": 2,
+      "offDaysInput": "1, 21"
+    },
+    {
+      "id": "w3",
+      "name": "C",
+      "points": 3,
+      "offDaysInput": "10"
+    },
+    {
+      "id": "w4",
+      "name": "D",
+      "points": 3,
+      "offDaysInput": "3, 18"
+    },
+    {
+      "id": "w-1778711539148-4",
+      "name": "勤務者5",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711540266-5",
+      "name": "勤務者6",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711540812-6",
+      "name": "勤務者7",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711541217-7",
+      "name": "勤務者8",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711541578-8",
+      "name": "勤務者9",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711541882-9",
+      "name": "勤務者10",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711547000-10",
+      "name": "勤務者11",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711547189-11",
+      "name": "勤務者12",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711547375-12",
+      "name": "勤務者13",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711547547-13",
+      "name": "勤務者14",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711547703-14",
+      "name": "勤務者15",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711550124-15",
+      "name": "勤務者16",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711550296-16",
+      "name": "勤務者17",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711550467-17",
+      "name": "勤務者18",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711550609-18",
+      "name": "勤務者19",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711551477-19",
+      "name": "勤務者20",
+      "points": 2,
+      "offDaysInput": ""
+    },
+    {
+      "id": "w-1778711552070-20",
+      "name": "勤務者21",
+      "points": 2,
+      "offDaysInput": ""
+    }
+  ],
+  "schedule": null,
+  "lastMsg": "整合チェック: 勤務者数×出勤日数（21×13=273）が、日数×1日の出勤者数（28×10=280）と一致しません。どちらかを調整してください。"
+}

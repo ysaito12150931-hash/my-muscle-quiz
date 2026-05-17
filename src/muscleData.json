@@ -1,0 +1,2000 @@
+[
+  {
+    "id": 1,
+    "category": "頭頸部 - 頭蓋表筋",
+    "nameJa": "前頭筋",
+    "nameEn": "Frontalis",
+    "origin": "帽状腱膜",
+    "insertion": "眉毛の皮膚、鼻根部の皮膚",
+    "innervation": "顔面神経（側頭枝）"
+  },
+  {
+    "id": 2,
+    "category": "頭頸部 - 頭蓋表筋",
+    "nameJa": "後頭筋",
+    "nameEn": "Occipitalis",
+    "origin": "後頭骨（上項線）",
+    "insertion": "帽状腱膜",
+    "innervation": "顔面神経（後耳介神経）"
+  },
+  {
+    "id": 3,
+    "category": "頭頸部 - 頭蓋表筋",
+    "nameJa": "側頭頭頂筋",
+    "nameEn": "Temporoparietalis",
+    "origin": "側頭部の筋膜",
+    "insertion": "帽状腱膜の外側縁",
+    "innervation": "顔面神経（側頭枝）"
+  },
+  {
+    "id": 4,
+    "category": "頭頸部 - 眼瞼・眉",
+    "nameJa": "眼輪筋",
+    "nameEn": "Orbicularis oculi",
+    "origin": "前頭骨、上顎骨、内側眼瞼靭帯",
+    "insertion": "眼窩周囲の皮膚、眼瞼",
+    "innervation": "顔面神経（側頭枝・頬枝）"
+  },
+  {
+    "id": 5,
+    "category": "頭頸部 - 眼瞼・眉",
+    "nameJa": "皺眉筋",
+    "nameEn": "Corrugator supercilii",
+    "origin": "前頭骨（鼻部）",
+    "insertion": "眉毛の中央部の皮膚",
+    "innervation": "顔面神経（側頭枝）"
+  },
+  {
+    "id": 6,
+    "category": "頭頸部 - 眼瞼・眉",
+    "nameJa": "眉毛下制筋",
+    "nameEn": "Depressor supercilii",
+    "origin": "上顎骨の前頭突起",
+    "insertion": "眉毛内側の皮膚",
+    "innervation": "顔面神経（側頭枝）"
+  },
+  {
+    "id": 7,
+    "category": "頭頸部 - 鼻部",
+    "nameJa": "鼻筋",
+    "nameEn": "Nasalis",
+    "origin": "上顎骨（犬歯窩の部）",
+    "insertion": "鼻背の腱膜、鼻翼の皮膚",
+    "innervation": "顔面神経（頬枝）"
+  },
+  {
+    "id": 8,
+    "category": "頭頸部 - 鼻部",
+    "nameJa": "鼻根筋",
+    "nameEn": "Procerus",
+    "origin": "鼻骨、外側鼻軟骨の筋膜",
+    "insertion": "眉間の皮膚",
+    "innervation": "顔面神経（側頭枝・頬枝）"
+  },
+  {
+    "id": 9,
+    "category": "頭頸部 - 鼻部",
+    "nameJa": "鼻中隔下制筋",
+    "nameEn": "Depressor septi nasi",
+    "origin": "上顎骨（中切歯の歯槽隆起）",
+    "insertion": "鼻中隔、鼻翼の皮膚",
+    "innervation": "顔面神経（頬枝）"
+  },
+  {
+    "id": 10,
+    "category": "頭頸部 - 口部",
+    "nameJa": "上唇鼻翼挙筋",
+    "nameEn": "Levator labii superioris alaeque nasi",
+    "origin": "上顎骨（前頭突起）",
+    "insertion": "鼻翼の軟骨、上唇の皮膚",
+    "innervation": "顔面神経（頬枝）"
+  },
+  {
+    "id": 11,
+    "category": "頭頸部 - 口部",
+    "nameJa": "上唇挙筋",
+    "nameEn": "Levator labii superioris",
+    "origin": "上顎骨（眼窩下縁の上方）",
+    "insertion": "上唇の皮膚",
+    "innervation": "顔面神経（頬枝）"
+  },
+  {
+    "id": 12,
+    "category": "頭頸部 - 口部",
+    "nameJa": "大頬骨筋",
+    "nameEn": "Zygomaticus major",
+    "origin": "頬骨（外側面）",
+    "insertion": "口角の皮膚、口輪筋",
+    "innervation": "顔面神経（頬枝）"
+  },
+  {
+    "id": 13,
+    "category": "頭頸部 - 口部",
+    "nameJa": "小頬骨筋",
+    "nameEn": "Zygomaticus minor",
+    "origin": "頬骨（前面）",
+    "insertion": "上唇の皮膚",
+    "innervation": "顔面神経（頬枝）"
+  },
+  {
+    "id": 14,
+    "category": "頭頸部 - 口部",
+    "nameJa": "口角挙筋",
+    "nameEn": "Levator anguli oris",
+    "origin": "上顎骨（犬歯窩）",
+    "insertion": "口角の皮膚",
+    "innervation": "顔面神経（頬枝）"
+  },
+  {
+    "id": 15,
+    "category": "頭頸部 - 口部",
+    "nameJa": "笑筋",
+    "nameEn": "Risorius",
+    "origin": "耳下腺筋膜、咬筋筋膜",
+    "insertion": "口角の皮膚",
+    "innervation": "顔面神経（頬枝）"
+  },
+  {
+    "id": 16,
+    "category": "頭頸部 - 口部",
+    "nameJa": "頬筋",
+    "nameEn": "Buccinator",
+    "origin": "上顎骨・下顎骨の歯槽突起、翼突下顎縫線",
+    "insertion": "口輪筋、口角の皮膚",
+    "innervation": "顔面神経（頬枝）"
+  },
+  {
+    "id": 17,
+    "category": "頭頸部 - 口部",
+    "nameJa": "口輪筋",
+    "nameEn": "Orbicularis oris",
+    "origin": "口裂周囲の諸筋、上顎骨・下顎骨",
+    "insertion": "口裂周囲の皮膚",
+    "innervation": "顔面神経（頬枝・下顎縁枝）"
+  },
+  {
+    "id": 18,
+    "category": "頭頸部 - 口部",
+    "nameJa": "口角下制筋",
+    "nameEn": "Depressor anguli oris",
+    "origin": "下顎骨（下縁）",
+    "insertion": "口角の皮膚",
+    "innervation": "顔面神経（下顎縁枝）"
+  },
+  {
+    "id": 19,
+    "category": "頭頸部 - 口部",
+    "nameJa": "下唇下制筋",
+    "nameEn": "Depressor labii inferioris",
+    "origin": "下顎骨（前面、オトガイ孔付近）",
+    "insertion": "下唇の皮膚",
+    "innervation": "顔面神経（下顎縁枝）"
+  },
+  {
+    "id": 20,
+    "category": "頭頸部 - 口部",
+    "nameJa": "オトガイ筋",
+    "nameEn": "Mentalis",
+    "origin": "下顎骨（側切歯の歯槽隆起）",
+    "insertion": "オトガイの皮膚",
+    "innervation": "顔面神経（下顎縁枝）"
+  },
+  {
+    "id": 21,
+    "category": "頭頸部 - 耳部",
+    "nameJa": "前耳介筋",
+    "nameEn": "Auricularis anterior",
+    "origin": "側頭部の筋膜",
+    "insertion": "耳介の前部",
+    "innervation": "顔面神経（側頭枝）"
+  },
+  {
+    "id": 22,
+    "category": "頭頸部 - 耳部",
+    "nameJa": "上耳介筋",
+    "nameEn": "Auricularis superior",
+    "origin": "帽状腱膜",
+    "insertion": "耳介の上部",
+    "innervation": "顔面神経（後耳介神経）"
+  },
+  {
+    "id": 23,
+    "category": "頭頸部 - 耳部",
+    "nameJa": "後耳介筋",
+    "nameEn": "Auricularis posterior",
+    "origin": "側頭骨の乳様突起",
+    "insertion": "耳介の後部",
+    "innervation": "顔面神経（後耳介神経）"
+  },
+  {
+    "id": 24,
+    "category": "頭頸部 - 眼球運動",
+    "nameJa": "上直筋",
+    "nameEn": "Superior rectus",
+    "origin": "総腱輪（Zinnの腱輪）",
+    "insertion": "強膜（眼球の上面）",
+    "innervation": "動眼神経"
+  },
+  {
+    "id": 25,
+    "category": "頭頸部 - 眼球運動",
+    "nameJa": "下直筋",
+    "nameEn": "Inferior rectus",
+    "origin": "総腱輪",
+    "insertion": "強膜（眼球の下面）",
+    "innervation": "動眼神経"
+  },
+  {
+    "id": 26,
+    "category": "頭頸部 - 眼球運動",
+    "nameJa": "内側直筋",
+    "nameEn": "Medial rectus",
+    "origin": "総腱輪",
+    "insertion": "強膜（眼球の内側面）",
+    "innervation": "動眼神経"
+  },
+  {
+    "id": 27,
+    "category": "頭頸部 - 眼球運動",
+    "nameJa": "外側直筋",
+    "nameEn": "Lateral rectus",
+    "origin": "総腱輪",
+    "insertion": "強膜（眼球の外側面）",
+    "innervation": "外転神経"
+  },
+  {
+    "id": 28,
+    "category": "頭頸部 - 眼球運動",
+    "nameJa": "上斜筋",
+    "nameEn": "Superior oblique",
+    "origin": "蝶形骨体",
+    "insertion": "滑車を経て強膜（眼球の後上面）",
+    "innervation": "滑車神経"
+  },
+  {
+    "id": 29,
+    "category": "頭頸部 - 眼球運動",
+    "nameJa": "下斜筋",
+    "nameEn": "Inferior oblique",
+    "origin": "上顎骨（眼窩下壁の前内側）",
+    "insertion": "強膜（眼球の後下面）",
+    "innervation": "動眼神経"
+  },
+  {
+    "id": 30,
+    "category": "頭頸部 - 眼瞼",
+    "nameJa": "上眼瞼挙筋",
+    "nameEn": "Levator palpebrae superioris",
+    "origin": "蝶形骨の小翼",
+    "insertion": "上眼瞼の皮膚、瞼板",
+    "innervation": "動眼神経"
+  },
+  {
+    "id": 31,
+    "category": "頭頸部 - 中耳",
+    "nameJa": "アブミ骨筋",
+    "nameEn": "Stapedius",
+    "origin": "鼓室の後壁（錐体隆起）",
+    "insertion": "アブミ骨の頸部",
+    "innervation": "顔面神経（アブミ骨筋神経）"
+  },
+  {
+    "id": 32,
+    "category": "頭頸部 - 中耳",
+    "nameJa": "鼓膜張筋",
+    "nameEn": "Tensor tympani",
+    "origin": "耳管の軟骨部、蝶形骨大翼",
+    "insertion": "ツチ骨の柄",
+    "innervation": "下顎神経（内側翼突筋神経の枝）"
+  },
+  {
+    "id": 33,
+    "category": "頭頸部 - 咀嚼筋",
+    "nameJa": "咬筋",
+    "nameEn": "Masseter",
+    "origin": "頬骨弓の下縁と内面",
+    "insertion": "下顎枝の外側面、下顎角",
+    "innervation": "下顎神経（咬筋神経）"
+  },
+  {
+    "id": 34,
+    "category": "頭頸部 - 咀嚼筋",
+    "nameJa": "側頭筋",
+    "nameEn": "Temporalis",
+    "origin": "側頭窩、側頭筋膜",
+    "insertion": "下顎骨の筋突起、下顎枝の前縁",
+    "innervation": "下顎神経（深側頭神経）"
+  },
+  {
+    "id": 35,
+    "category": "頭頸部 - 咀嚼筋",
+    "nameJa": "外側翼突筋",
+    "nameEn": "Lateral pterygoid",
+    "origin": "蝶形骨（大翼の下側頭面、翼状突起外側板）",
+    "insertion": "下顎頸、顎関節の関節円板",
+    "innervation": "下顎神経（外側翼突筋神経）"
+  },
+  {
+    "id": 36,
+    "category": "頭頸部 - 咀嚼筋",
+    "nameJa": "内側翼突筋",
+    "nameEn": "Medial pterygoid",
+    "origin": "蝶形骨（翼状窩）",
+    "insertion": "下顎角の内側面（翼突筋粗面）",
+    "innervation": "下顎神経（内側翼突筋神経）"
+  },
+  {
+    "id": 37,
+    "category": "頭頸部 - 舌筋(外舌筋)",
+    "nameJa": "オトガイ舌筋",
+    "nameEn": "Genioglossus",
+    "origin": "下顎骨の内面（オトガイ棘）",
+    "insertion": "舌全体、舌骨体",
+    "innervation": "舌下神経"
+  },
+  {
+    "id": 38,
+    "category": "頭頸部 - 舌筋(外舌筋)",
+    "nameJa": "舌骨舌筋",
+    "nameEn": "Hyoglossus",
+    "origin": "舌骨の大角・体",
+    "insertion": "舌の側面",
+    "innervation": "舌下神経"
+  },
+  {
+    "id": 39,
+    "category": "頭頸部 - 舌筋(外舌筋)",
+    "nameJa": "茎突舌筋",
+    "nameEn": "Styloglossus",
+    "origin": "側頭骨の茎状突起",
+    "insertion": "舌の側面・下面",
+    "innervation": "舌下神経"
+  },
+  {
+    "id": 40,
+    "category": "頭頸部 - 舌筋(外舌筋)",
+    "nameJa": "口蓋舌筋",
+    "nameEn": "Palatoglossus",
+    "origin": "口蓋腱膜",
+    "insertion": "舌の側面",
+    "innervation": "迷走神経（咽頭神経叢）"
+  },
+  {
+    "id": 41,
+    "category": "頭頸部 - 舌筋(内舌筋)",
+    "nameJa": "上縦舌筋",
+    "nameEn": "Superior longitudinal muscle",
+    "origin": "舌根部の粘膜下",
+    "insertion": "舌尖",
+    "innervation": "舌下神経"
+  },
+  {
+    "id": 42,
+    "category": "頭頸部 - 舌筋(内舌筋)",
+    "nameJa": "下縦舌筋",
+    "nameEn": "Inferior longitudinal muscle",
+    "origin": "舌根部",
+    "insertion": "舌尖",
+    "innervation": "舌下神経"
+  },
+  {
+    "id": 43,
+    "category": "頭頸部 - 舌筋(内舌筋)",
+    "nameJa": "横舌筋",
+    "nameEn": "Transverse muscle of tongue",
+    "origin": "舌中隔",
+    "insertion": "舌の側縁",
+    "innervation": "舌下神経"
+  },
+  {
+    "id": 44,
+    "category": "頭頸部 - 舌筋(内舌筋)",
+    "nameJa": "垂直舌筋",
+    "nameEn": "Vertical muscle of tongue",
+    "origin": "舌背の粘膜下",
+    "insertion": "舌下面の粘膜下",
+    "innervation": "舌下神経"
+  },
+  {
+    "id": 45,
+    "category": "頭頸部 - 口蓋筋",
+    "nameJa": "口蓋帆挙筋",
+    "nameEn": "Levator veli palatini",
+    "origin": "側頭骨の岩様部、耳管軟骨",
+    "insertion": "口蓋腱膜",
+    "innervation": "迷走神経（咽頭神経叢）"
+  },
+  {
+    "id": 46,
+    "category": "頭頸部 - 口蓋筋",
+    "nameJa": "口蓋帆張筋",
+    "nameEn": "Tensor veli palatini",
+    "origin": "蝶形骨（翼状突起）、耳管軟骨",
+    "insertion": "口蓋腱膜（翼突鉤を回る）",
+    "innervation": "下顎神経"
+  },
+  {
+    "id": 47,
+    "category": "頭頸部 - 口蓋筋",
+    "nameJa": "口蓋垂筋",
+    "nameEn": "Musculus uvulae",
+    "origin": "硬口蓋の後鼻棘、口蓋腱膜",
+    "insertion": "口蓋垂の粘膜",
+    "innervation": "迷走神経（咽頭神経叢）"
+  },
+  {
+    "id": 48,
+    "category": "頭頸部 - 口蓋筋",
+    "nameJa": "口蓋咽頭筋",
+    "nameEn": "Palatopharyngeus",
+    "origin": "口蓋腱膜、硬口蓋",
+    "insertion": "甲状軟骨の後縁、咽頭の側壁",
+    "innervation": "迷走神経（咽頭神経叢）"
+  },
+  {
+    "id": 49,
+    "category": "頭頸部 - 咽頭筋",
+    "nameJa": "上咽頭収縮筋",
+    "nameEn": "Superior pharyngeal constrictor",
+    "origin": "翼突鉤、翼突下顎縫線、下顎骨",
+    "insertion": "咽頭縫線",
+    "innervation": "迷走神経（咽頭神経叢）"
+  },
+  {
+    "id": 50,
+    "category": "頭頸部 - 咽頭筋",
+    "nameJa": "中咽頭収縮筋",
+    "nameEn": "Middle pharyngeal constrictor",
+    "origin": "舌骨（大角・小角）、茎突舌骨靭帯",
+    "insertion": "咽頭縫線",
+    "innervation": "迷走神経（咽頭神経叢）"
+  },
+  {
+    "id": 51,
+    "category": "頭頸部 - 咽頭筋",
+    "nameJa": "下咽頭収縮筋",
+    "nameEn": "Inferior pharyngeal constrictor",
+    "origin": "甲状軟骨の斜線、環状軟骨",
+    "insertion": "咽頭縫線",
+    "innervation": "迷走神経（咽頭神経叢）"
+  },
+  {
+    "id": 52,
+    "category": "頭頸部 - 咽頭筋",
+    "nameJa": "茎突咽頭筋",
+    "nameEn": "Stylopharyngeus",
+    "origin": "側頭骨の茎状突起",
+    "insertion": "甲状軟骨の上縁、咽頭壁",
+    "innervation": "舌咽神経"
+  },
+  {
+    "id": 53,
+    "category": "頭頸部 - 咽頭筋",
+    "nameJa": "耳管咽頭筋",
+    "nameEn": "Salpingopharyngeus",
+    "origin": "耳管軟骨の下縁",
+    "insertion": "口蓋咽頭筋と合流して咽頭壁へ",
+    "innervation": "迷走神経（咽頭神経叢）"
+  },
+  {
+    "id": 54,
+    "category": "頭頸部 - 喉頭筋",
+    "nameJa": "輪状甲状筋",
+    "nameEn": "Cricothyroid",
+    "origin": "環状軟骨の前外側面",
+    "insertion": "甲状軟骨の下縁と下角",
+    "innervation": "迷走神経（上喉頭神経外枝）"
+  },
+  {
+    "id": 55,
+    "category": "頭頸部 - 喉頭筋",
+    "nameJa": "後輪状披裂筋",
+    "nameEn": "Posterior cricoarytenoid",
+    "origin": "環状軟骨板の後面",
+    "insertion": "披裂軟骨の筋突起",
+    "innervation": "迷走神経（反回神経）"
+  },
+  {
+    "id": 56,
+    "category": "頭頸部 - 喉頭筋",
+    "nameJa": "外側輪状披裂筋",
+    "nameEn": "Lateral cricoarytenoid",
+    "origin": "環状軟骨弓の上縁",
+    "insertion": "披裂軟骨の筋突起",
+    "innervation": "迷走神経（反回神経）"
+  },
+  {
+    "id": 57,
+    "category": "頭頸部 - 喉頭筋",
+    "nameJa": "横披裂筋",
+    "nameEn": "Transverse arytenoid",
+    "origin": "一方の披裂軟骨の後面",
+    "insertion": "対側の披裂軟骨の後面",
+    "innervation": "迷走神経（反回神経）"
+  },
+  {
+    "id": 58,
+    "category": "頭頸部 - 喉頭筋",
+    "nameJa": "斜披裂筋",
+    "nameEn": "Oblique arytenoid",
+    "origin": "一方の披裂軟骨の筋突起",
+    "insertion": "対側の披裂軟骨の尖",
+    "innervation": "迷走神経（反回神経）"
+  },
+  {
+    "id": 59,
+    "category": "頭頸部 - 喉頭筋",
+    "nameJa": "甲状披裂筋",
+    "nameEn": "Thyroarytenoid",
+    "origin": "甲状軟骨の前面内側",
+    "insertion": "披裂軟骨の前外側面",
+    "innervation": "迷走神経（反回神経）"
+  },
+  {
+    "id": 60,
+    "category": "頭頸部 - 喉頭筋",
+    "nameJa": "声帯筋",
+    "nameEn": "Vocalis",
+    "origin": "甲状軟骨の前面内側",
+    "insertion": "披裂軟骨の声帯突起",
+    "innervation": "迷走神経（反回神経）"
+  },
+  {
+    "id": 61,
+    "category": "頭頸部 - 浅頸筋",
+    "nameJa": "広頚筋",
+    "nameEn": "Platysma",
+    "origin": "大胸筋・三角筋を覆う筋膜",
+    "insertion": "下顎骨の下縁、口角・下唇の皮膚",
+    "innervation": "顔面神経（頚枝）"
+  },
+  {
+    "id": 62,
+    "category": "頭頸部 - 側頸筋",
+    "nameJa": "胸鎖乳突筋",
+    "nameEn": "Sternocleidomastoid",
+    "origin": "胸骨柄、鎖骨の内側1/3",
+    "insertion": "側頭骨の乳様突起、後頭骨の上項線",
+    "innervation": "副神経、頚神経叢の枝"
+  },
+  {
+    "id": 63,
+    "category": "頭頸部 - 舌骨上筋群",
+    "nameJa": "顎二腹筋",
+    "nameEn": "Digastric",
+    "origin": "（前腹）下顎骨二腹筋窩、（後腹）乳突切痕",
+    "insertion": "中間腱を介して舌骨体",
+    "innervation": "（前）下顎神経、（後）顔面神経"
+  },
+  {
+    "id": 64,
+    "category": "頭頸部 - 舌骨上筋群",
+    "nameJa": "茎突舌骨筋",
+    "nameEn": "Stylohyoid",
+    "origin": "側頭骨の茎状突起",
+    "insertion": "舌骨体",
+    "innervation": "顔面神経"
+  },
+  {
+    "id": 65,
+    "category": "頭頸部 - 舌骨上筋群",
+    "nameJa": "顎舌骨筋",
+    "nameEn": "Mylohyoid",
+    "origin": "下顎骨の内面（顎舌骨筋線）",
+    "insertion": "舌骨体、正中縫線",
+    "innervation": "下顎神経"
+  },
+  {
+    "id": 66,
+    "category": "頭頸部 - 舌骨上筋群",
+    "nameJa": "オトガイ舌骨筋",
+    "nameEn": "Geniohyoid",
+    "origin": "下顎骨の内面（オトガイ棘）",
+    "insertion": "舌骨体",
+    "innervation": "第1頚神経（舌下神経経由）"
+  },
+  {
+    "id": 67,
+    "category": "頭頸部 - 舌骨下筋群",
+    "nameJa": "胸骨舌骨筋",
+    "nameEn": "Sternohyoid",
+    "origin": "胸骨柄、鎖骨内端",
+    "insertion": "舌骨体下縁",
+    "innervation": "頚神経叢（頚神経ワナ）"
+  },
+  {
+    "id": 68,
+    "category": "頭頸部 - 舌骨下筋群",
+    "nameJa": "胸骨甲状筋",
+    "nameEn": "Sternothyroid",
+    "origin": "胸骨柄、第1肋軟骨",
+    "insertion": "甲状軟骨の斜線",
+    "innervation": "頚神経叢（頚神経ワナ）"
+  },
+  {
+    "id": 69,
+    "category": "頭頸部 - 舌骨下筋群",
+    "nameJa": "甲状舌骨筋",
+    "nameEn": "Thyrohyoid",
+    "origin": "甲状軟骨の斜線",
+    "insertion": "舌骨の大角・体",
+    "innervation": "第1頚神経（舌下神経経由）"
+  },
+  {
+    "id": 70,
+    "category": "頭頸部 - 舌骨下筋群",
+    "nameJa": "肩甲舌骨筋",
+    "nameEn": "Omohyoid",
+    "origin": "肩甲骨の上縁",
+    "insertion": "舌骨体下縁",
+    "innervation": "頚神経叢（頚神経ワナ）"
+  },
+  {
+    "id": 71,
+    "category": "頭頸部 - 斜角筋群",
+    "nameJa": "前斜角筋",
+    "nameEn": "Anterior scalene",
+    "origin": "C3-C6横突起前結節",
+    "insertion": "第1肋骨（前斜角筋結節）",
+    "innervation": "腕神経叢の枝"
+  },
+  {
+    "id": 72,
+    "category": "頭頸部 - 斜角筋群",
+    "nameJa": "中斜角筋",
+    "nameEn": "Middle scalene",
+    "origin": "C2-C7横突起後結節",
+    "insertion": "第1肋骨（鎖骨下動脈溝より後方）",
+    "innervation": "腕神経叢の枝"
+  },
+  {
+    "id": 73,
+    "category": "頭頸部 - 斜角筋群",
+    "nameJa": "後斜角筋",
+    "nameEn": "Posterior scalene",
+    "origin": "C5-C7横突起後結節",
+    "insertion": "第2肋骨外側面",
+    "innervation": "腕神経叢の枝"
+  },
+  {
+    "id": 74,
+    "category": "頭頸部 - 椎前筋群",
+    "nameJa": "頭長筋",
+    "nameEn": "Longus capitis",
+    "origin": "C3-C6横突起前結節",
+    "insertion": "後頭骨の底部",
+    "innervation": "頚神経叢の枝"
+  },
+  {
+    "id": 75,
+    "category": "頭頸部 - 椎前筋群",
+    "nameJa": "頚長筋",
+    "nameEn": "Longus colli",
+    "origin": "C3-T3椎体・横突起",
+    "insertion": "C1-C6椎体・横突起前結節",
+    "innervation": "頚神経叢・腕神経叢の枝"
+  },
+  {
+    "id": 76,
+    "category": "頭頸部 - 椎前筋群",
+    "nameJa": "前頭直筋",
+    "nameEn": "Rectus capitis anterior",
+    "origin": "環椎の横突起・外側塊",
+    "insertion": "後頭骨の底部",
+    "innervation": "第1,2頚神経前枝"
+  },
+  {
+    "id": 77,
+    "category": "頭頸部 - 椎前筋群",
+    "nameJa": "外側頭直筋",
+    "nameEn": "Rectus capitis lateralis",
+    "origin": "環椎の横突起",
+    "insertion": "後頭骨の頸静脈突起",
+    "innervation": "第1,2頚神経前枝"
+  },
+  {
+    "id": 78,
+    "category": "脊柱・背部 - 後頭下筋",
+    "nameJa": "大後頭直筋",
+    "nameEn": "Rectus capitis posterior major",
+    "origin": "軸椎の棘突起",
+    "insertion": "後頭骨（下項線）",
+    "innervation": "後頭下神経(C1)"
+  },
+  {
+    "id": 79,
+    "category": "脊柱・背部 - 後頭下筋",
+    "nameJa": "小後頭直筋",
+    "nameEn": "Rectus capitis posterior minor",
+    "origin": "環椎の後結節",
+    "insertion": "後頭骨（下項線より下方）",
+    "innervation": "後頭下神経(C1)"
+  },
+  {
+    "id": 80,
+    "category": "脊柱・背部 - 後頭下筋",
+    "nameJa": "上頭斜筋",
+    "nameEn": "Obliquus capitis superior",
+    "origin": "環椎の横突起",
+    "insertion": "後頭骨（下項線の外側部）",
+    "innervation": "後頭下神経(C1)"
+  },
+  {
+    "id": 81,
+    "category": "脊柱・背部 - 後頭下筋",
+    "nameJa": "下頭斜筋",
+    "nameEn": "Obliquus capitis inferior",
+    "origin": "軸椎の棘突起",
+    "insertion": "環椎の横突起",
+    "innervation": "後頭下神経(C1)"
+  },
+  {
+    "id": 82,
+    "category": "脊柱・背部 - 浅背筋(第1層)",
+    "nameJa": "僧帽筋",
+    "nameEn": "Trapezius",
+    "origin": "後頭骨、項靭帯、C7〜T12棘突起",
+    "insertion": "鎖骨外側1/3、肩峰、肩甲棘",
+    "innervation": "副神経、頚神経叢"
+  },
+  {
+    "id": 83,
+    "category": "脊柱・背部 - 浅背筋(第1層)",
+    "nameJa": "広背筋",
+    "nameEn": "Latissimus dorsi",
+    "origin": "T7〜L5棘突起、仙骨、腸骨稜",
+    "insertion": "上腕骨小結節稜",
+    "innervation": "胸背神経"
+  },
+  {
+    "id": 84,
+    "category": "脊柱・背部 - 浅背筋(第2層)",
+    "nameJa": "肩甲挙筋",
+    "nameEn": "Levator scapulae",
+    "origin": "C1-C4横突起",
+    "insertion": "肩甲骨の上角、内側縁",
+    "innervation": "肩甲背神経"
+  },
+  {
+    "id": 85,
+    "category": "脊柱・背部 - 浅背筋(第2層)",
+    "nameJa": "大菱形筋",
+    "nameEn": "Rhomboid major",
+    "origin": "T2-T5棘突起",
+    "insertion": "肩甲骨の内側縁",
+    "innervation": "肩甲背神経"
+  },
+  {
+    "id": 86,
+    "category": "脊柱・背部 - 浅背筋(第2層)",
+    "nameJa": "小菱形筋",
+    "nameEn": "Rhomboid minor",
+    "origin": "C7-T1棘突起",
+    "insertion": "肩甲骨の内側縁上部",
+    "innervation": "肩甲背神経"
+  },
+  {
+    "id": 87,
+    "category": "脊柱・背部 - 深背筋(第1層)",
+    "nameJa": "上後鋸筋",
+    "nameEn": "Serratus posterior superior",
+    "origin": "C6-T2棘突起",
+    "insertion": "第2〜5肋骨",
+    "innervation": "第1〜4肋間神経"
+  },
+  {
+    "id": 88,
+    "category": "脊柱・背部 - 深背筋(第1層)",
+    "nameJa": "下後鋸筋",
+    "nameEn": "Serratus posterior inferior",
+    "origin": "T11-L2棘突起",
+    "insertion": "第9〜12肋骨",
+    "innervation": "第9〜12肋間神経"
+  },
+  {
+    "id": 89,
+    "category": "脊柱・背部 - 深背筋(第2層)",
+    "nameJa": "頭板状筋",
+    "nameEn": "Splenius capitis",
+    "origin": "項靭帯、C3-T3棘突起",
+    "insertion": "乳様突起、上項線",
+    "innervation": "脊髄神経後枝"
+  },
+  {
+    "id": 90,
+    "category": "脊柱・背部 - 深背筋(第2層)",
+    "nameJa": "頚板状筋",
+    "nameEn": "Splenius cervicis",
+    "origin": "T3-T6棘突起",
+    "insertion": "C1-C3横突起",
+    "innervation": "脊髄神経後枝"
+  },
+  {
+    "id": 91,
+    "category": "脊柱・背部 - 脊柱起立筋",
+    "nameJa": "腸肋筋 (頚/胸/腰)",
+    "nameEn": "Iliocostalis (cervicis/thoracis/lumborum)",
+    "origin": "腸骨稜、仙骨、肋骨角",
+    "insertion": "上位の肋骨角、頚椎横突起",
+    "innervation": "脊髄神経後枝"
+  },
+  {
+    "id": 92,
+    "category": "脊柱・背部 - 脊柱起立筋",
+    "nameJa": "最長筋 (頭/頚/胸)",
+    "nameEn": "Longissimus (capitis/cervicis/thoracis)",
+    "origin": "仙骨、腰・胸椎横突起",
+    "insertion": "上位胸・頚椎横突起、乳様突起",
+    "innervation": "脊髄神経後枝"
+  },
+  {
+    "id": 93,
+    "category": "脊柱・背部 - 脊柱起立筋",
+    "nameJa": "棘筋 (頭/頚/胸)",
+    "nameEn": "Spinalis (capitis/cervicis/thoracis)",
+    "origin": "上位腰椎・下位胸椎の棘突起",
+    "insertion": "上位胸椎・頚椎の棘突起、後頭骨",
+    "innervation": "脊髄神経後枝"
+  },
+  {
+    "id": 94,
+    "category": "脊柱・背部 - 横突棘筋",
+    "nameJa": "半棘筋 (頭/頚/胸)",
+    "nameEn": "Semispinalis (capitis/cervicis/thoracis)",
+    "origin": "胸・頚椎の横突起",
+    "insertion": "上位の棘突起（5-6椎跳び）、後頭骨",
+    "innervation": "脊髄神経後枝"
+  },
+  {
+    "id": 95,
+    "category": "脊柱・背部 - 横突棘筋",
+    "nameJa": "多裂筋",
+    "nameEn": "Multifidus",
+    "origin": "仙骨、腰椎乳様突起、胸・頚椎横突起",
+    "insertion": "2〜4つ上の棘突起",
+    "innervation": "脊髄神経後枝"
+  },
+  {
+    "id": 96,
+    "category": "脊柱・背部 - 横突棘筋",
+    "nameJa": "長・短回旋筋",
+    "nameEn": "Rotatores (longus/brevis)",
+    "origin": "全椎骨の横突起",
+    "insertion": "1〜2つ上の棘突起基部",
+    "innervation": "脊髄神経後枝"
+  },
+  {
+    "id": 97,
+    "category": "脊柱・背部 - 深層短筋",
+    "nameJa": "棘間筋",
+    "nameEn": "Interspinales",
+    "origin": "棘突起",
+    "insertion": "隣接する上位の棘突起",
+    "innervation": "脊髄神経後枝"
+  },
+  {
+    "id": 98,
+    "category": "脊柱・背部 - 深層短筋",
+    "nameJa": "横突間筋",
+    "nameEn": "Intertransversarii",
+    "origin": "横突起",
+    "insertion": "隣接する上位の横突起",
+    "innervation": "脊髄神経前・後枝"
+  },
+  {
+    "id": 99,
+    "category": "胸・腹部 - 胸腕筋",
+    "nameJa": "大胸筋",
+    "nameEn": "Pectoralis major",
+    "origin": "鎖骨、胸骨、第1-6肋軟骨",
+    "insertion": "上腕骨大結節稜",
+    "innervation": "外側・内側胸筋神経"
+  },
+  {
+    "id": 100,
+    "category": "胸・腹部 - 胸腕筋",
+    "nameJa": "小胸筋",
+    "nameEn": "Pectoralis minor",
+    "origin": "第3-5肋骨",
+    "insertion": "肩甲骨烏口突起",
+    "innervation": "内側胸筋神経"
+  },
+  {
+    "id": 101,
+    "category": "胸・腹部 - 胸腕筋",
+    "nameJa": "鎖骨下筋",
+    "nameEn": "Subclavius",
+    "origin": "第1肋骨",
+    "insertion": "鎖骨下面",
+    "innervation": "鎖骨下筋神経"
+  },
+  {
+    "id": 102,
+    "category": "胸・腹部 - 胸腕筋",
+    "nameJa": "前鋸筋",
+    "nameEn": "Serratus anterior",
+    "origin": "第1-9肋骨",
+    "insertion": "肩甲骨内側縁",
+    "innervation": "長胸神経"
+  },
+  {
+    "id": 103,
+    "category": "胸・腹部 - 固有胸筋",
+    "nameJa": "外肋間筋",
+    "nameEn": "External intercostals",
+    "origin": "各肋骨の下縁",
+    "insertion": "下隣の肋骨の上縁",
+    "innervation": "肋間神経"
+  },
+  {
+    "id": 104,
+    "category": "胸・腹部 - 固有胸筋",
+    "nameJa": "内肋間筋",
+    "nameEn": "Internal intercostals",
+    "origin": "各肋骨の上縁",
+    "insertion": "上隣の肋骨の下縁",
+    "innervation": "肋間神経"
+  },
+  {
+    "id": 105,
+    "category": "胸・腹部 - 固有胸筋",
+    "nameJa": "最内肋間筋",
+    "nameEn": "Innermost intercostals",
+    "origin": "各肋骨の内縁",
+    "insertion": "下隣の肋骨の内縁",
+    "innervation": "肋間神経"
+  },
+  {
+    "id": 106,
+    "category": "胸・腹部 - 固有胸筋",
+    "nameJa": "胸横筋",
+    "nameEn": "Transversus thoracis",
+    "origin": "胸骨下部後面",
+    "insertion": "第2-6肋軟骨後面",
+    "innervation": "肋間神経"
+  },
+  {
+    "id": 107,
+    "category": "胸・腹部 - 固有胸筋",
+    "nameJa": "肋下筋",
+    "nameEn": "Subcostales",
+    "origin": "下位肋骨の内面",
+    "insertion": "1-2個下の肋骨内面",
+    "innervation": "肋間神経"
+  },
+  {
+    "id": 108,
+    "category": "胸・腹部 - 固有胸筋",
+    "nameJa": "肋骨挙筋 (長/短)",
+    "nameEn": "Levatores costarum",
+    "origin": "C7-T11横突起",
+    "insertion": "直下(または2個下)の肋骨角",
+    "innervation": "脊髄神経後枝"
+  },
+  {
+    "id": 109,
+    "category": "胸・腹部 - 横隔膜",
+    "nameJa": "横隔膜",
+    "nameEn": "Diaphragm",
+    "origin": "剣状突起、第7-12肋骨、腰椎",
+    "insertion": "腱中心",
+    "innervation": "横隔神経"
+  },
+  {
+    "id": 110,
+    "category": "胸・腹部 - 前腹筋",
+    "nameJa": "腹直筋",
+    "nameEn": "Rectus abdominis",
+    "origin": "恥骨結合・恥骨結節",
+    "insertion": "剣状突起、第5-7肋軟骨",
+    "innervation": "肋間神経"
+  },
+  {
+    "id": 111,
+    "category": "胸・腹部 - 前腹筋",
+    "nameJa": "錐体筋",
+    "nameEn": "Pyramidalis",
+    "origin": "恥骨",
+    "insertion": "白線下部",
+    "innervation": "肋下神経"
+  },
+  {
+    "id": 112,
+    "category": "胸・腹部 - 側腹筋",
+    "nameJa": "外腹斜筋",
+    "nameEn": "External oblique",
+    "origin": "第5-12肋骨外面",
+    "insertion": "腸骨稜、鼠径靭帯、白線",
+    "innervation": "肋間神経、腸骨下腹神経"
+  },
+  {
+    "id": 113,
+    "category": "胸・腹部 - 側腹筋",
+    "nameJa": "内腹斜筋",
+    "nameEn": "Internal oblique",
+    "origin": "胸腰筋膜、腸骨稜、鼠径靭帯",
+    "insertion": "第10-12肋骨、白線",
+    "innervation": "肋間神経、腸骨下腹/鼠径神経"
+  },
+  {
+    "id": 114,
+    "category": "胸・腹部 - 側腹筋",
+    "nameJa": "腹横筋",
+    "nameEn": "Transversus abdominis",
+    "origin": "下位6肋軟骨、胸腰筋膜、腸骨稜",
+    "insertion": "白線",
+    "innervation": "肋間神経、腸骨下腹/鼠径神経"
+  },
+  {
+    "id": 115,
+    "category": "胸・腹部 - 後腹筋",
+    "nameJa": "腰方形筋",
+    "nameEn": "Quadratus lumborum",
+    "origin": "腸骨稜、腸腰靭帯",
+    "insertion": "第12肋骨、L1-L4横突起",
+    "innervation": "腰神経叢"
+  },
+  {
+    "id": 116,
+    "category": "胸・腹部 - 後腹筋",
+    "nameJa": "大腰筋",
+    "nameEn": "Psoas major",
+    "origin": "T12-L4椎体・横突起",
+    "insertion": "大腿骨小転子",
+    "innervation": "腰神経叢"
+  },
+  {
+    "id": 117,
+    "category": "胸・腹部 - 後腹筋",
+    "nameJa": "小腰筋",
+    "nameEn": "Psoas minor",
+    "origin": "T12-L1椎体",
+    "insertion": "腸恥隆起",
+    "innervation": "腰神経叢"
+  },
+  {
+    "id": 118,
+    "category": "胸・腹部 - 後腹筋",
+    "nameJa": "腸骨筋",
+    "nameEn": "Iliacus",
+    "origin": "腸骨窩",
+    "insertion": "大腿骨小転子（大腰筋腱と合流）",
+    "innervation": "大腿神経"
+  },
+  {
+    "id": 119,
+    "category": "骨盤・会陰 - 肛門挙筋",
+    "nameJa": "恥骨直腸筋",
+    "nameEn": "Puborectalis",
+    "origin": "恥骨後面",
+    "insertion": "直腸後方をU字に囲む",
+    "innervation": "仙骨神経叢"
+  },
+  {
+    "id": 120,
+    "category": "骨盤・会陰 - 肛門挙筋",
+    "nameJa": "恥骨尾骨筋",
+    "nameEn": "Pubococcygeus",
+    "origin": "恥骨後面",
+    "insertion": "尾骨、肛門尾骨靭帯",
+    "innervation": "仙骨神経叢"
+  },
+  {
+    "id": 121,
+    "category": "骨盤・会陰 - 肛門挙筋",
+    "nameJa": "腸骨尾骨筋",
+    "nameEn": "Iliococcygeus",
+    "origin": "骨盤筋膜腱弓、坐骨棘",
+    "insertion": "尾骨、肛門尾骨靭帯",
+    "innervation": "仙骨神経叢"
+  },
+  {
+    "id": 122,
+    "category": "骨盤・会陰 - 骨盤底",
+    "nameJa": "尾骨筋",
+    "nameEn": "Coccygeus",
+    "origin": "坐骨棘",
+    "insertion": "尾骨、仙骨下部側縁",
+    "innervation": "仙骨神経叢"
+  },
+  {
+    "id": 123,
+    "category": "骨盤・会陰 - 外陰部筋",
+    "nameJa": "球海綿体筋",
+    "nameEn": "Bulbospongiosus",
+    "origin": "会陰中心腱",
+    "insertion": "海綿体/陰核脚",
+    "innervation": "陰部神経"
+  },
+  {
+    "id": 124,
+    "category": "骨盤・会陰 - 外陰部筋",
+    "nameJa": "坐骨海綿体筋",
+    "nameEn": "Ischiocavernosus",
+    "origin": "坐骨結節",
+    "insertion": "陰茎/陰核脚",
+    "innervation": "陰部神経"
+  },
+  {
+    "id": 125,
+    "category": "骨盤・会陰 - 外陰部筋",
+    "nameJa": "浅会陰横筋",
+    "nameEn": "Superficial transverse perineal",
+    "origin": "坐骨結節",
+    "insertion": "会陰中心腱",
+    "innervation": "陰部神経"
+  },
+  {
+    "id": 126,
+    "category": "骨盤・会陰 - 尿生殖隔膜",
+    "nameJa": "深会陰横筋",
+    "nameEn": "Deep transverse perineal",
+    "origin": "坐骨枝",
+    "insertion": "会陰中心腱",
+    "innervation": "陰部神経"
+  },
+  {
+    "id": 127,
+    "category": "骨盤・会陰 - 尿生殖隔膜",
+    "nameJa": "外尿道括約筋",
+    "nameEn": "External urethral sphincter",
+    "origin": "坐骨・恥骨下枝",
+    "insertion": "尿道周囲",
+    "innervation": "陰部神経"
+  },
+  {
+    "id": 128,
+    "category": "骨盤・会陰 - 直腸部",
+    "nameJa": "外肛門括約筋",
+    "nameEn": "External anal sphincter",
+    "origin": "会陰中心腱、尾骨",
+    "insertion": "肛門周囲",
+    "innervation": "陰部神経"
+  },
+  {
+    "id": 129,
+    "category": "上肢 - 肩甲筋",
+    "nameJa": "三角筋",
+    "nameEn": "Deltoid",
+    "origin": "鎖骨、肩峰、肩甲棘",
+    "insertion": "上腕骨三角筋粗面",
+    "innervation": "腋窩神経"
+  },
+  {
+    "id": 130,
+    "category": "上肢 - 肩甲筋",
+    "nameJa": "棘上筋",
+    "nameEn": "Supraspinatus",
+    "origin": "肩甲骨棘上窩",
+    "insertion": "上腕骨大結節",
+    "innervation": "肩甲上神経"
+  },
+  {
+    "id": 131,
+    "category": "上肢 - 肩甲筋",
+    "nameJa": "棘下筋",
+    "nameEn": "Infraspinatus",
+    "origin": "肩甲骨棘下窩",
+    "insertion": "上腕骨大結節",
+    "innervation": "肩甲上神経"
+  },
+  {
+    "id": 132,
+    "category": "上肢 - 肩甲筋",
+    "nameJa": "小円筋",
+    "nameEn": "Teres minor",
+    "origin": "肩甲骨外側縁",
+    "insertion": "上腕骨大結節",
+    "innervation": "腋窩神経"
+  },
+  {
+    "id": 133,
+    "category": "上肢 - 肩甲筋",
+    "nameJa": "大円筋",
+    "nameEn": "Teres major",
+    "origin": "肩甲骨下角",
+    "insertion": "上腕骨小結節稜",
+    "innervation": "下肩甲下神経"
+  },
+  {
+    "id": 134,
+    "category": "上肢 - 肩甲筋",
+    "nameJa": "肩甲下筋",
+    "nameEn": "Subscapularis",
+    "origin": "肩甲骨肩甲下窩",
+    "insertion": "上腕骨小結節",
+    "innervation": "肩甲下神経"
+  },
+  {
+    "id": 135,
+    "category": "上肢 - 上腕屈筋",
+    "nameJa": "上腕二頭筋",
+    "nameEn": "Biceps brachii",
+    "origin": "関節上結節(長頭)、烏口突起(短頭)",
+    "insertion": "橈骨粗面",
+    "innervation": "筋皮神経"
+  },
+  {
+    "id": 136,
+    "category": "上肢 - 上腕屈筋",
+    "nameJa": "烏口腕筋",
+    "nameEn": "Coracobrachialis",
+    "origin": "肩甲骨烏口突起",
+    "insertion": "上腕骨内側",
+    "innervation": "筋皮神経"
+  },
+  {
+    "id": 137,
+    "category": "上肢 - 上腕屈筋",
+    "nameJa": "上腕筋",
+    "nameEn": "Brachialis",
+    "origin": "上腕骨前面下半分",
+    "insertion": "尺骨粗面",
+    "innervation": "筋皮神経"
+  },
+  {
+    "id": 138,
+    "category": "上肢 - 上腕伸筋",
+    "nameJa": "上腕三頭筋",
+    "nameEn": "Triceps brachii",
+    "origin": "関節下結節(長)、上腕骨後面(外側・内側)",
+    "insertion": "尺骨肘頭",
+    "innervation": "橈骨神経"
+  },
+  {
+    "id": 139,
+    "category": "上肢 - 上腕伸筋",
+    "nameJa": "肘筋",
+    "nameEn": "Anconeus",
+    "origin": "上腕骨外側上顆",
+    "insertion": "尺骨後面",
+    "innervation": "橈骨神経"
+  },
+  {
+    "id": 140,
+    "category": "上肢 - 前腕屈筋",
+    "nameJa": "円回内筋",
+    "nameEn": "Pronator teres",
+    "origin": "上腕骨内側上顆、尺骨鉤状突起",
+    "insertion": "橈骨外側面",
+    "innervation": "正中神経"
+  },
+  {
+    "id": 141,
+    "category": "上肢 - 前腕屈筋",
+    "nameJa": "橈側手根屈筋",
+    "nameEn": "Flexor carpi radialis",
+    "origin": "上腕骨内側上顆",
+    "insertion": "第2・3中手骨底",
+    "innervation": "正中神経"
+  },
+  {
+    "id": 142,
+    "category": "上肢 - 前腕屈筋",
+    "nameJa": "長掌筋",
+    "nameEn": "Palmaris longus",
+    "origin": "上腕骨内側上顆",
+    "insertion": "手掌腱膜",
+    "innervation": "正中神経"
+  },
+  {
+    "id": 143,
+    "category": "上肢 - 前腕屈筋",
+    "nameJa": "尺側手根屈筋",
+    "nameEn": "Flexor carpi ulnaris",
+    "origin": "内側上顆、尺骨後面",
+    "insertion": "豆状骨、第5中手骨底",
+    "innervation": "尺骨神経"
+  },
+  {
+    "id": 144,
+    "category": "上肢 - 前腕屈筋",
+    "nameJa": "浅指屈筋",
+    "nameEn": "Flexor digitorum superficialis",
+    "origin": "内側上顆、橈骨前面",
+    "insertion": "第2-5指中節骨",
+    "innervation": "正中神経"
+  },
+  {
+    "id": 145,
+    "category": "上肢 - 前腕屈筋",
+    "nameJa": "深指屈筋",
+    "nameEn": "Flexor digitorum profundus",
+    "origin": "尺骨前面、骨間膜",
+    "insertion": "第2-5指末節骨",
+    "innervation": "正中神経、尺骨神経"
+  },
+  {
+    "id": 146,
+    "category": "上肢 - 前腕屈筋",
+    "nameJa": "長母指屈筋",
+    "nameEn": "Flexor pollicis longus",
+    "origin": "橈骨前面",
+    "insertion": "母指末節骨",
+    "innervation": "正中神経"
+  },
+  {
+    "id": 147,
+    "category": "上肢 - 前腕屈筋",
+    "nameJa": "方形回内筋",
+    "nameEn": "Pronator quadratus",
+    "origin": "尺骨遠位前面",
+    "insertion": "橈骨遠位前面",
+    "innervation": "正中神経"
+  },
+  {
+    "id": 148,
+    "category": "上肢 - 前腕伸筋",
+    "nameJa": "腕橈骨筋",
+    "nameEn": "Brachioradialis",
+    "origin": "上腕骨外側上顆稜",
+    "insertion": "橈骨茎状突起",
+    "innervation": "橈骨神経"
+  },
+  {
+    "id": 149,
+    "category": "上肢 - 前腕伸筋",
+    "nameJa": "長橈側手根伸筋",
+    "nameEn": "Extensor carpi radialis longus",
+    "origin": "外側上顆稜",
+    "insertion": "第2中手骨背側",
+    "innervation": "橈骨神経"
+  },
+  {
+    "id": 150,
+    "category": "上肢 - 前腕伸筋",
+    "nameJa": "短橈側手根伸筋",
+    "nameEn": "Extensor carpi radialis brevis",
+    "origin": "外側上顆",
+    "insertion": "第3中手骨背側",
+    "innervation": "橈骨神経"
+  },
+  {
+    "id": 151,
+    "category": "上肢 - 前腕伸筋",
+    "nameJa": "指伸筋",
+    "nameEn": "Extensor digitorum",
+    "origin": "外側上顆",
+    "insertion": "第2-5指指背腱膜",
+    "innervation": "橈骨神経"
+  },
+  {
+    "id": 152,
+    "category": "上肢 - 前腕伸筋",
+    "nameJa": "小指伸筋",
+    "nameEn": "Extensor digiti minimi",
+    "origin": "外側上顆",
+    "insertion": "小指指背腱膜",
+    "innervation": "橈骨神経"
+  },
+  {
+    "id": 153,
+    "category": "上肢 - 前腕伸筋",
+    "nameJa": "尺側手根伸筋",
+    "nameEn": "Extensor carpi ulnaris",
+    "origin": "外側上顆",
+    "insertion": "第5中手骨背側",
+    "innervation": "橈骨神経"
+  },
+  {
+    "id": 154,
+    "category": "上肢 - 前腕伸筋",
+    "nameJa": "回外筋",
+    "nameEn": "Supinator",
+    "origin": "外側上顆、尺骨回外筋稜",
+    "insertion": "橈骨上部",
+    "innervation": "橈骨神経"
+  },
+  {
+    "id": 155,
+    "category": "上肢 - 前腕伸筋",
+    "nameJa": "長母指外転筋",
+    "nameEn": "Abductor pollicis longus",
+    "origin": "橈骨・尺骨後面",
+    "insertion": "第1中手骨底",
+    "innervation": "橈骨神経"
+  },
+  {
+    "id": 156,
+    "category": "上肢 - 前腕伸筋",
+    "nameJa": "短母指伸筋",
+    "nameEn": "Extensor pollicis brevis",
+    "origin": "橈骨後面",
+    "insertion": "母指基節骨",
+    "innervation": "橈骨神経"
+  },
+  {
+    "id": 157,
+    "category": "上肢 - 前腕伸筋",
+    "nameJa": "長母指伸筋",
+    "nameEn": "Extensor pollicis longus",
+    "origin": "尺骨後面",
+    "insertion": "母指末節骨",
+    "innervation": "橈骨神経"
+  },
+  {
+    "id": 158,
+    "category": "上肢 - 前腕伸筋",
+    "nameJa": "示指伸筋",
+    "nameEn": "Extensor indicis",
+    "origin": "尺骨後面",
+    "insertion": "示指指背腱膜",
+    "innervation": "橈骨神経"
+  },
+  {
+    "id": 159,
+    "category": "上肢 - 手内筋",
+    "nameJa": "短母指外転筋",
+    "nameEn": "Abductor pollicis brevis",
+    "origin": "舟状骨、屈筋支帯",
+    "insertion": "母指基節骨",
+    "innervation": "正中神経"
+  },
+  {
+    "id": 160,
+    "category": "上肢 - 手内筋",
+    "nameJa": "短母指屈筋",
+    "nameEn": "Flexor pollicis brevis",
+    "origin": "大菱形骨、屈筋支帯",
+    "insertion": "母指基節骨",
+    "innervation": "正中神経、尺骨神経"
+  },
+  {
+    "id": 161,
+    "category": "上肢 - 手内筋",
+    "nameJa": "母指対立筋",
+    "nameEn": "Opponens pollicis",
+    "origin": "大菱形骨、屈筋支帯",
+    "insertion": "第1中手骨",
+    "innervation": "正中神経"
+  },
+  {
+    "id": 162,
+    "category": "上肢 - 手内筋",
+    "nameJa": "母指内転筋",
+    "nameEn": "Adductor pollicis",
+    "origin": "第2・3中手骨、有頭骨",
+    "insertion": "母指基節骨",
+    "innervation": "尺骨神経"
+  },
+  {
+    "id": 163,
+    "category": "上肢 - 手内筋",
+    "nameJa": "短掌筋",
+    "nameEn": "Palmaris brevis",
+    "origin": "手掌腱膜",
+    "insertion": "小指球の皮膚",
+    "innervation": "尺骨神経"
+  },
+  {
+    "id": 164,
+    "category": "上肢 - 手内筋",
+    "nameJa": "小指外転筋",
+    "nameEn": "Abductor digiti minimi",
+    "origin": "豆状骨",
+    "insertion": "小指基節骨",
+    "innervation": "尺骨神経"
+  },
+  {
+    "id": 165,
+    "category": "上肢 - 手内筋",
+    "nameJa": "短小指屈筋",
+    "nameEn": "Flexor digiti minimi brevis",
+    "origin": "有鉤骨、屈筋支帯",
+    "insertion": "小指基節骨",
+    "innervation": "尺骨神経"
+  },
+  {
+    "id": 166,
+    "category": "上肢 - 手内筋",
+    "nameJa": "小指対立筋",
+    "nameEn": "Opponens digiti minimi",
+    "origin": "有鉤骨、屈筋支帯",
+    "insertion": "第5中手骨",
+    "innervation": "尺骨神経"
+  },
+  {
+    "id": 167,
+    "category": "上肢 - 手内筋",
+    "nameJa": "虫様筋(第1〜4)",
+    "nameEn": "Lumbricals (1-4)",
+    "origin": "深指屈筋腱",
+    "insertion": "指背腱膜",
+    "innervation": "第1・2:正中、第3・4:尺骨神経"
+  },
+  {
+    "id": 168,
+    "category": "上肢 - 手内筋",
+    "nameJa": "掌側骨間筋(第1〜3)",
+    "nameEn": "Palmar interossei (1-3)",
+    "origin": "第2,4,5中手骨",
+    "insertion": "第2,4,5基節骨、指背腱膜",
+    "innervation": "尺骨神経"
+  },
+  {
+    "id": 169,
+    "category": "上肢 - 手内筋",
+    "nameJa": "背側骨間筋(第1〜4)",
+    "nameEn": "Dorsal interossei (1-4)",
+    "origin": "隣接する中手骨",
+    "insertion": "第2,3,4基節骨、指背腱膜",
+    "innervation": "尺骨神経"
+  },
+  {
+    "id": 170,
+    "category": "下肢 - 内寛骨筋",
+    "nameJa": "大腰筋",
+    "nameEn": "Psoas major",
+    "origin": "T12-L4椎体・横突起",
+    "insertion": "大腿骨小転子",
+    "innervation": "腰神経叢"
+  },
+  {
+    "id": 171,
+    "category": "下肢 - 内寛骨筋",
+    "nameJa": "腸骨筋",
+    "nameEn": "Iliacus",
+    "origin": "腸骨窩",
+    "insertion": "大腿骨小転子",
+    "innervation": "大腿神経"
+  },
+  {
+    "id": 172,
+    "category": "下肢 - 外寛骨筋",
+    "nameJa": "大殿筋",
+    "nameEn": "Gluteus maximus",
+    "origin": "腸骨、仙骨、尾骨",
+    "insertion": "腸脛靭帯、大腿骨臀筋粗面",
+    "innervation": "下臀神経"
+  },
+  {
+    "id": 173,
+    "category": "下肢 - 外寛骨筋",
+    "nameJa": "中殿筋",
+    "nameEn": "Gluteus medius",
+    "origin": "腸骨翼外面",
+    "insertion": "大転子",
+    "innervation": "上臀神経"
+  },
+  {
+    "id": 174,
+    "category": "下肢 - 外寛骨筋",
+    "nameJa": "小殿筋",
+    "nameEn": "Gluteus minimus",
+    "origin": "腸骨翼外面（下方）",
+    "insertion": "大転子前面",
+    "innervation": "上臀神経"
+  },
+  {
+    "id": 175,
+    "category": "下肢 - 外寛骨筋",
+    "nameJa": "大腿筋膜張筋",
+    "nameEn": "Tensor fasciae latae",
+    "origin": "上前腸骨棘",
+    "insertion": "腸脛靭帯",
+    "innervation": "上臀神経"
+  },
+  {
+    "id": 176,
+    "category": "下肢 - 外寛骨筋",
+    "nameJa": "梨状筋",
+    "nameEn": "Piriformis",
+    "origin": "仙骨前面",
+    "insertion": "大転子",
+    "innervation": "仙骨神経叢"
+  },
+  {
+    "id": 177,
+    "category": "下肢 - 外寛骨筋",
+    "nameJa": "内閉鎖筋",
+    "nameEn": "Obturator internus",
+    "origin": "閉鎖膜内面",
+    "insertion": "転子窩",
+    "innervation": "仙骨神経叢"
+  },
+  {
+    "id": 178,
+    "category": "下肢 - 外寛骨筋",
+    "nameJa": "上双子筋",
+    "nameEn": "Superior gemellus",
+    "origin": "坐骨棘",
+    "insertion": "転子窩",
+    "innervation": "仙骨神経叢"
+  },
+  {
+    "id": 179,
+    "category": "下肢 - 外寛骨筋",
+    "nameJa": "下双子筋",
+    "nameEn": "Inferior gemellus",
+    "origin": "坐骨結節",
+    "insertion": "転子窩",
+    "innervation": "仙骨神経叢"
+  },
+  {
+    "id": 180,
+    "category": "下肢 - 外寛骨筋",
+    "nameJa": "大腿方形筋",
+    "nameEn": "Quadratus femoris",
+    "origin": "坐骨結節",
+    "insertion": "大腿骨転子間稜",
+    "innervation": "仙骨神経叢"
+  },
+  {
+    "id": 181,
+    "category": "下肢 - 外寛骨筋",
+    "nameJa": "外閉鎖筋",
+    "nameEn": "Obturator externus",
+    "origin": "閉鎖膜外面",
+    "insertion": "転子窩",
+    "innervation": "閉鎖神経"
+  },
+  {
+    "id": 182,
+    "category": "下肢 - 大腿伸筋",
+    "nameJa": "縫工筋",
+    "nameEn": "Sartorius",
+    "origin": "上前腸骨棘",
+    "insertion": "脛骨粗面内側（鵞足）",
+    "innervation": "大腿神経"
+  },
+  {
+    "id": 183,
+    "category": "下肢 - 大腿伸筋",
+    "nameJa": "大腿直筋",
+    "nameEn": "Rectus femoris",
+    "origin": "下前腸骨棘、寛骨臼上縁",
+    "insertion": "膝蓋骨、脛骨粗面",
+    "innervation": "大腿神経"
+  },
+  {
+    "id": 184,
+    "category": "下肢 - 大腿伸筋",
+    "nameJa": "外側広筋",
+    "nameEn": "Vastus lateralis",
+    "origin": "大腿骨粗線外側唇",
+    "insertion": "膝蓋骨、脛骨粗面",
+    "innervation": "大腿神経"
+  },
+  {
+    "id": 185,
+    "category": "下肢 - 大腿伸筋",
+    "nameJa": "内側広筋",
+    "nameEn": "Vastus medialis",
+    "origin": "大腿骨粗線内側唇",
+    "insertion": "膝蓋骨、脛骨粗面",
+    "innervation": "大腿神経"
+  },
+  {
+    "id": 186,
+    "category": "下肢 - 大腿伸筋",
+    "nameJa": "中間広筋",
+    "nameEn": "Vastus intermedius",
+    "origin": "大腿骨前面",
+    "insertion": "膝蓋骨、脛骨粗面",
+    "innervation": "大腿神経"
+  },
+  {
+    "id": 187,
+    "category": "下肢 - 大腿伸筋",
+    "nameJa": "膝関節筋",
+    "nameEn": "Articularis genus",
+    "origin": "大腿骨遠位前面",
+    "insertion": "膝関節包",
+    "innervation": "大腿神経"
+  },
+  {
+    "id": 188,
+    "category": "下肢 - 大腿内転筋",
+    "nameJa": "恥骨筋",
+    "nameEn": "Pectineus",
+    "origin": "恥骨櫛",
+    "insertion": "大腿骨恥骨筋線",
+    "innervation": "大腿神経、閉鎖神経"
+  },
+  {
+    "id": 189,
+    "category": "下肢 - 大腿内転筋",
+    "nameJa": "長内転筋",
+    "nameEn": "Adductor longus",
+    "origin": "恥骨結節下",
+    "insertion": "大腿骨粗線内側唇",
+    "innervation": "閉鎖神経"
+  },
+  {
+    "id": 190,
+    "category": "下肢 - 大腿内転筋",
+    "nameJa": "短内転筋",
+    "nameEn": "Adductor brevis",
+    "origin": "恥骨下枝",
+    "insertion": "大腿骨粗線上部",
+    "innervation": "閉鎖神経"
+  },
+  {
+    "id": 191,
+    "category": "下肢 - 大腿内転筋",
+    "nameJa": "大内転筋",
+    "nameEn": "Adductor magnus",
+    "origin": "坐骨・恥骨下枝",
+    "insertion": "粗線、内転筋結節",
+    "innervation": "閉鎖神経、坐骨神経"
+  },
+  {
+    "id": 192,
+    "category": "下肢 - 大腿内転筋",
+    "nameJa": "小内転筋",
+    "nameEn": "Adductor minimus",
+    "origin": "恥骨下枝",
+    "insertion": "粗線上部",
+    "innervation": "閉鎖神経"
+  },
+  {
+    "id": 193,
+    "category": "下肢 - 大腿内転筋",
+    "nameJa": "薄筋",
+    "nameEn": "Gracilis",
+    "origin": "恥骨結合下部",
+    "insertion": "脛骨粗面内側（鵞足）",
+    "innervation": "閉鎖神経"
+  },
+  {
+    "id": 194,
+    "category": "下肢 - 大腿屈筋",
+    "nameJa": "大腿二頭筋(長頭/短頭)",
+    "nameEn": "Biceps femoris",
+    "origin": "坐骨結節(長)、粗線外側唇(短)",
+    "insertion": "腓骨頭",
+    "innervation": "坐骨神経(脛骨/腓骨部)"
+  },
+  {
+    "id": 195,
+    "category": "下肢 - 大腿屈筋",
+    "nameJa": "半腱様筋",
+    "nameEn": "Semitendinosus",
+    "origin": "坐骨結節",
+    "insertion": "脛骨粗面内側（鵞足）",
+    "innervation": "坐骨神経（脛骨部）"
+  },
+  {
+    "id": 196,
+    "category": "下肢 - 大腿屈筋",
+    "nameJa": "半膜様筋",
+    "nameEn": "Semimembranosus",
+    "origin": "坐骨結節",
+    "insertion": "脛骨内側顆",
+    "innervation": "坐骨神経（脛骨部）"
+  },
+  {
+    "id": 197,
+    "category": "下肢 - 下腿伸筋",
+    "nameJa": "前脛骨筋",
+    "nameEn": "Tibialis anterior",
+    "origin": "脛骨外側面",
+    "insertion": "内側楔状骨、第1中足骨",
+    "innervation": "深腓骨神経"
+  },
+  {
+    "id": 198,
+    "category": "下肢 - 下腿伸筋",
+    "nameJa": "長趾伸筋",
+    "nameEn": "Extensor digitorum longus",
+    "origin": "脛骨外側顆、腓骨前面",
+    "insertion": "第2-5趾末節骨",
+    "innervation": "深腓骨神経"
+  },
+  {
+    "id": 199,
+    "category": "下肢 - 下腿伸筋",
+    "nameJa": "長母趾伸筋",
+    "nameEn": "Extensor hallucis longus",
+    "origin": "腓骨前面",
+    "insertion": "母趾末節骨",
+    "innervation": "深腓骨神経"
+  },
+  {
+    "id": 200,
+    "category": "下肢 - 下腿伸筋",
+    "nameJa": "第三腓骨筋",
+    "nameEn": "Fibularis tertius",
+    "origin": "腓骨遠位前面",
+    "insertion": "第5中足骨底",
+    "innervation": "深腓骨神経"
+  },
+  {
+    "id": 201,
+    "category": "下肢 - 下腿腓骨筋",
+    "nameJa": "長腓骨筋",
+    "nameEn": "Fibularis longus",
+    "origin": "腓骨外側面",
+    "insertion": "内側楔状骨、第1中足骨",
+    "innervation": "浅腓骨神経"
+  },
+  {
+    "id": 202,
+    "category": "下肢 - 下腿腓骨筋",
+    "nameJa": "短腓骨筋",
+    "nameEn": "Fibularis brevis",
+    "origin": "腓骨遠位外側面",
+    "insertion": "第5中足骨底",
+    "innervation": "浅腓骨神経"
+  },
+  {
+    "id": 203,
+    "category": "下肢 - 下腿屈筋",
+    "nameJa": "腓腹筋(内側/外側頭)",
+    "nameEn": "Gastrocnemius",
+    "origin": "大腿骨内側・外側上顆",
+    "insertion": "踵骨隆起",
+    "innervation": "脛骨神経"
+  },
+  {
+    "id": 204,
+    "category": "下肢 - 下腿屈筋",
+    "nameJa": "ヒラメ筋",
+    "nameEn": "Soleus",
+    "origin": "腓骨頭、脛骨ヒラメ筋線",
+    "insertion": "踵骨隆起",
+    "innervation": "脛骨神経"
+  },
+  {
+    "id": 205,
+    "category": "下肢 - 下腿屈筋",
+    "nameJa": "足底筋",
+    "nameEn": "Plantaris",
+    "origin": "大腿骨外側上顆",
+    "insertion": "踵骨隆起",
+    "innervation": "脛骨神経"
+  },
+  {
+    "id": 206,
+    "category": "下肢 - 下腿屈筋",
+    "nameJa": "膝窩筋",
+    "nameEn": "Popliteus",
+    "origin": "大腿骨外側上顆",
+    "insertion": "脛骨後面",
+    "innervation": "脛骨神経"
+  },
+  {
+    "id": 207,
+    "category": "下肢 - 下腿屈筋",
+    "nameJa": "後脛骨筋",
+    "nameEn": "Tibialis posterior",
+    "origin": "脛骨・腓骨後面",
+    "insertion": "舟状骨、楔状骨、中足骨",
+    "innervation": "脛骨神経"
+  },
+  {
+    "id": 208,
+    "category": "下肢 - 下腿屈筋",
+    "nameJa": "長趾屈筋",
+    "nameEn": "Flexor digitorum longus",
+    "origin": "脛骨後面",
+    "insertion": "第2-5趾末節骨",
+    "innervation": "脛骨神経"
+  },
+  {
+    "id": 209,
+    "category": "下肢 - 下腿屈筋",
+    "nameJa": "長母趾屈筋",
+    "nameEn": "Flexor hallucis longus",
+    "origin": "腓骨後面",
+    "insertion": "母趾末節骨",
+    "innervation": "脛骨神経"
+  },
+  {
+    "id": 210,
+    "category": "下肢 - 足内筋(背側)",
+    "nameJa": "短趾伸筋",
+    "nameEn": "Extensor digitorum brevis",
+    "origin": "踵骨上外側面",
+    "insertion": "第2-4趾指背腱膜",
+    "innervation": "深腓骨神経"
+  },
+  {
+    "id": 211,
+    "category": "下肢 - 足内筋(背側)",
+    "nameJa": "短母趾伸筋",
+    "nameEn": "Extensor hallucis brevis",
+    "origin": "踵骨上外側面",
+    "insertion": "母趾基節骨",
+    "innervation": "深腓骨神経"
+  },
+  {
+    "id": 212,
+    "category": "下肢 - 足内筋(底側)",
+    "nameJa": "母趾外転筋",
+    "nameEn": "Abductor hallucis",
+    "origin": "踵骨隆起内側",
+    "insertion": "母趾基節骨",
+    "innervation": "内側足底神経"
+  },
+  {
+    "id": 213,
+    "category": "下肢 - 足内筋(底側)",
+    "nameJa": "短母趾屈筋",
+    "nameEn": "Flexor hallucis brevis",
+    "origin": "立方骨",
+    "insertion": "母趾基節骨",
+    "innervation": "内側足底神経"
+  },
+  {
+    "id": 214,
+    "category": "下肢 - 足内筋(底側)",
+    "nameJa": "母趾内転筋",
+    "nameEn": "Adductor hallucis",
+    "origin": "第2-4中足骨、靱帯",
+    "insertion": "母趾基節骨",
+    "innervation": "外側足底神経"
+  },
+  {
+    "id": 215,
+    "category": "下肢 - 足内筋(底側)",
+    "nameJa": "小趾外転筋",
+    "nameEn": "Abductor digiti minimi",
+    "origin": "踵骨隆起外側",
+    "insertion": "小趾基節骨",
+    "innervation": "外側足底神経"
+  },
+  {
+    "id": 216,
+    "category": "下肢 - 足内筋(底側)",
+    "nameJa": "短小趾屈筋",
+    "nameEn": "Flexor digiti minimi brevis",
+    "origin": "第5中足骨底",
+    "insertion": "小趾基節骨",
+    "innervation": "外側足底神経"
+  },
+  {
+    "id": 217,
+    "category": "下肢 - 足内筋(底側)",
+    "nameJa": "小趾対立筋",
+    "nameEn": "Opponens digiti minimi",
+    "origin": "長足底靭帯",
+    "insertion": "第5中足骨",
+    "innervation": "外側足底神経"
+  },
+  {
+    "id": 218,
+    "category": "下肢 - 足内筋(底側)",
+    "nameJa": "短趾屈筋",
+    "nameEn": "Flexor digitorum brevis",
+    "origin": "踵骨隆起",
+    "insertion": "第2-5趾中節骨",
+    "innervation": "内側足底神経"
+  },
+  {
+    "id": 219,
+    "category": "下肢 - 足内筋(底側)",
+    "nameJa": "足底方形筋",
+    "nameEn": "Quadratus plantae",
+    "origin": "踵骨足底面",
+    "insertion": "長趾屈筋腱",
+    "innervation": "外側足底神経"
+  },
+  {
+    "id": 220,
+    "category": "下肢 - 足内筋(底側)",
+    "nameJa": "虫様筋(第1〜4)",
+    "nameEn": "Lumbricals of foot (1-4)",
+    "origin": "長趾屈筋腱",
+    "insertion": "第2-5趾指背腱膜",
+    "innervation": "第1:内側、第2-4:外側足底神経"
+  },
+  {
+    "id": 221,
+    "category": "下肢 - 足内筋(底側)",
+    "nameJa": "底側骨間筋(第1〜3)",
+    "nameEn": "Plantar interossei (1-3)",
+    "origin": "第3-5中足骨",
+    "insertion": "第3-5趾基節骨",
+    "innervation": "外側足底神経"
+  },
+  {
+    "id": 222,
+    "category": "下肢 - 足内筋(底側)",
+    "nameJa": "背側骨間筋(第1〜4)",
+    "nameEn": "Dorsal interossei of foot (1-4)",
+    "origin": "隣接する中足骨",
+    "insertion": "第2-4趾基節骨",
+    "innervation": "外側足底神経"
+  }
+]
