@@ -23,6 +23,15 @@ npm run build
 npm run preview
 ```
 
+## GitHub Pages 公開
+
+1. リポジトリの **Settings → Pages**
+2. **Build and deployment → Source** を **Deploy from a branch** にする
+3. **Branch** を **`gh-pages`** / **`/ (root)`** にする（`main` ではない）
+4. `main` に push すると Actions が `npm run build` した `dist` を `gh-pages` ブランチへ反映する
+
+公開 URL: `https://<ユーザー名>.github.io/my-muscle-quiz/`
+
 ## ライセンス
 
 Private
